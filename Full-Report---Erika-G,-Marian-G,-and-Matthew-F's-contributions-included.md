@@ -116,7 +116,7 @@ Technically, no. However, due to the social stigma of online classes, they arenâ
 
 (Christensen, 1997)
 
-![] (https://github.com/mms142-groupf-2020/mms142-groupf-2020.github.io/blob/Images-for-Site/Image%202.jpg)
+![](https://github.com/mms142-groupf-2020/mms142-groupf-2020.github.io/blob/Images-for-Site/Image%202.jpg)
 
 ### HOW DOES ONLINE LEARNING DISRUPT TRADITIONAL FACE-TO-FACE EDUCATION? ###
 
