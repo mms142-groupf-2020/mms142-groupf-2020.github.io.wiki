@@ -1,4 +1,4 @@
-![10088](https://raw.githubusercontent.com/mms142-groupf-2020/mms142-groupf-2020.github.io/Images-for-Site/10088.jpg)
+![](https://github.com/mms142-groupf-2020/mms142-groupf-2020.github.io/blob/Images-for-Site/Image%201.jpg)
 
 # ONLINE LEARNING AS A DISRUPTIVE TECHNOLOGY #
 
@@ -62,7 +62,7 @@ the odds will be stacked in that firm’s favor, and the entrant is unlikely to 
 
 (Christensen, 1997)
 
-![3784896](https://raw.githubusercontent.com/mms142-groupf-2020/mms142-groupf-2020.github.io/Images-for-Site/3784896.jpg)
+![](https://github.com/mms142-groupf-2020/mms142-groupf-2020.github.io/blob/Images-for-Site/Image%203.jpg)
 
 ### WHAT IS ONLINE LEARNING? ###
 
@@ -80,7 +80,6 @@ communications, and conduct evaluations.
 -	It affords more flexibility in terms of time.
 -	The platforms that offer the courses are easy to use.
 
-![3818436](https://raw.githubusercontent.com/mms142-groupf-2020/mms142-groupf-2020.github.io/Images-for-Site/3818436.jpg)
 
      The cost of a college education here in the Philippines ranges from P300,000 to P100,000. While, Skillshare 
      prices their tutorials at P1200 Annually and P400 monthly and Udemy prices their courses at $9.99 (P481) per 
@@ -116,6 +115,8 @@ Yes. Online marketing and digital commerce have been around for decades, startin
 Technically, no. However, due to the social stigma of online classes, they aren’t immediately threatened by it: socially speaking, someone graduating from an MOOC would not have the same level of social awe as a graduate from a top-end university such as Harvard University. However, the innovation is not being ignored by existing providers: MOOCs often include courses taught by these same high-end universities. Existing providers, such as UP, are also adopting the new innovation into their systems.
 
 (Christensen, 1997)
+
+![] (https://github.com/mms142-groupf-2020/mms142-groupf-2020.github.io/blob/Images-for-Site/Image%202.jpg)
 
 ### HOW DOES ONLINE LEARNING DISRUPT TRADITIONAL FACE-TO-FACE EDUCATION? ###
 
